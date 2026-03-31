@@ -1,3 +1,15 @@
 .env
 /venv
 .idea
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+uploads/*.jpg
+uploads/*.png
+uploads/*.jpeg
+!uploads/.gitkeep
+EOF
